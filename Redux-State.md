@@ -1,4 +1,5 @@
-`store = {
+```
+store = {
   
   users: {
      currentUser: {
@@ -113,4 +114,4 @@
   }
   }
 }
-`
+```
